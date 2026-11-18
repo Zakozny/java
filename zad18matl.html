@@ -1,0 +1,44 @@
+<!DOCTYPE html>   
+<head>    
+<title> Użycie fukcji </title>    
+<meta charset="utf-8">   
+</head>  
+<body> 
+<div style="color:navy;font-size:50px;"> 
+<script language="JavaScript"> 
+var a=parseFloat(prompt("a=","")); 
+var b=parseFloat(prompt("b=","")); 
+function suma_mat(a, b) { 
+return a + b; 
+} 
+
+function odejmowanie_mat(a, b) {
+return a - b;
+}
+
+function mnożenie_mat(a, b) {
+return a * b;
+}
+
+function od_kwadratu_mat(a) {
+return a * a
+}
+
+function odd_kwadratu_mat(b) {
+return b * b
+}
+function reszta_z_dzielenia_a_przez_b_mat(a,b){
+    return a%b;
+}
+
+document.write("suma="+suma_mat(a,b)+"<br>"); 
+document.write("różnica="+odejmowanie_mat(a, b)+"<br>");
+document.write("mnożenie="+mnożenie_mat(a, b)+"<br>");
+document.write("a^2="+od_kwadratu_mat(a)+"<br>");
+document.write("b^2="+odd_kwadratu_mat(b)+"<br>");
+document.write("reszta z dzielenia a przez b="+reszta_z_dzielenia_a_przez_b_mat(a,b)+"<br>");
+
+</script> 
+</div> 
+</body> 
+</html>

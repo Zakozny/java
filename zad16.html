@@ -1,22 +1,21 @@
+<html> 
+   <body> 
+     <textarea cols="100" rows="50"> 
 <html>
 <body>
-<div style="color:green;font-size:40px;">
+<div style="color:green;font-size:49px;">
 <script language="JavaScript">
-var D1_mat=prompt("A=","");
-var D2_mat=prompt("B=","");
+var D1_mat=prompt("Data1=","");
+var G1_mat=prompt("Godzina1=","");
+var D2_mat=prompt("Data2=","");
+var G2_mat=prompt("Godzina2=","");
+var sekund;
 var a=parseFloat(D1_mat);
 var b=parseFloat(D2_mat);
-var c;
-var d;
-var e;
-var f;
-var o;
-c=a*a*a;
-d=3*a*a*b;
-e=3*a*b*b;
-f=b*b*b;
-o=c+d+e+f;
-document.write("("+a+" + "+b+")^3= "+a+"^3 + 3*(("+a+")^2)*("+b+") + 3*("+a+")*(("+b+")^2) + "+b+"^3 = "+c+" + "+d+" + "+e+" + "+f+" = "+o+"<br>");
+var c=parseFloat(G1_mat);
+var d=parseFloat(G2_mat);
+sekund=((a-b)*24+c-d)*3600;
+document.write("Ilość sekumd pomiędzy dniami "+a+" i "+b+" = "+sekund+"<br>");
 function okno_zamknij_matlach()
 {
 window.close()
@@ -26,3 +25,6 @@ window.close()
 <input type="button" value="zamknij okno" onclick="okno_zamknij_matlach()"/>
 </body>
 </html>
+ </textarea> 
+    </body> 
+</html> 

@@ -1,0 +1,59 @@
+<html>
+<head>
+<title>
+Zadanie 23
+</title>
+<script language="JavaScript">
+function ObliczWszystko()
+{
+var d_Mat = document.getElementsByName('bok_d')[0].value;
+var x_Mat = document.getElementsByName('bok_x')[0].value;
+Drabina(d_Mat, x_Mat);
+Alfa(d_Mat, x_Mat);
+}
+
+function Drabina(d_Mat_param, x_Mat_param)
+{
+c_Mat=parseFloat(d_Mat_param)
+d_Mat=parseFloat(x_Mat_param)
+Drabina_wynik_Mat=Math.sqrt((c_Mat*c_Mat)+(d_Mat*d_Mat))
+document.getElementsByName('drab')[0].value=Drabina_wynik_Mat.toFixed(2);
+}
+
+function Alfa(d_Mat_param, x_Mat_param)
+{
+c_Mat=parseFloat(d_Mat_param)
+d_Mat=parseFloat(x_Mat_param)
+var sinA_Mat = c_Mat/Math.sqrt((c_Mat*c_Mat)+(d_Mat*d_Mat));
+var aRad_Mat = Math.asin(sinA_Mat);
+var aDeg_Mat = aRad_Mat * (180 / Math.PI);
+Alfa_wynik_Mat=aDeg_Mat;
+document.getElementsByName('alfa')[0].value=Alfa_wynik_Mat.toFixed(2);
+}
+
+function okno_zamknij_Mat()
+{
+window.close()
+}
+</script>
+</head>
+<body>
+drabina i kąt 
+<br> <br>
+
+Podaj d=
+<input size="6" name="bok_d">
+Podaj x=
+<input size="6" name="bok_x">
+<br> <br>
+<input type="button" value="oblicz" onclick="ObliczWszystko()">
+<br> <br>
+Drabina=
+<input size="6" name="drab">
+Alfa=
+<input size="6" name="alfa">
+
+<br> <br>
+<input type="button" value="zamknij okno" onclick="okno_zamknij_Mat()"/>
+</body>
+</html>
