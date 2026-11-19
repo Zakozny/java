@@ -1,0 +1,63 @@
+<html> 
+   <body> 
+     <textarea cols="100" rows="50"> 
+
+<html>
+<head>
+<title>Zadanie 22</title>
+<script language="JavaScript">
+function Pole_mat()
+{
+    var a_dana_mat = parseFloat(document.getElementById('a_dana_mat').value);
+    var b_dana_mat = parseFloat(document.getElementById('b_dana_mat').value);
+    var wynik_mat = a_dana_mat * b_dana_mat;
+    
+    document.getElementById('pole').value = wynik_mat.toFixed(2);
+    alert("Pole=" + wynik_mat.toFixed(2) + " cm^2");
+    document.getElementById('wyprowadz_pole_mat').innerHTML = "Pole=" + wynik_mat.toFixed(2) + " cm^2";
+}
+
+function obwod_mat()
+{
+    var a_dana_mat = parseFloat(document.getElementById('a_dana_mat').value);
+    var b_dana_mat = parseFloat(document.getElementById('b_dana_mat').value);
+    var wynik_mat = 2 * (a_dana_mat + b_dana_mat);
+    
+    document.getElementById('obw').value = wynik_mat.toFixed(2);
+    alert("Obwod=" + wynik_mat.toFixed(2) + " cm");
+    document.getElementById('wyprowadz_obwod_mat').innerHTML = "Obwod=" + wynik_mat.toFixed(2) + " cm";
+}
+
+function okno_zamknij_mat()
+{
+    window.close();
+}
+</script>
+</head>
+<body>
+obwody prostkąta czy coś
+<br><br>
+
+Podaj a= <input size="6" id="a_dana_mat">
+Podaj b= <input size="6" id="b_dana_mat">
+<br><br>
+
+<input type="button" value="Oblicz pole" onclick="Pole_mat()">
+<input type="button" value="Oblicz obwod" onclick="obwod_mat()">
+<br><br>
+
+pole= <input size="6" id="pole">
+obw= <input size="6" id="obw">
+<br><br>
+
+<div id="wyprowadz_pole_mat"></div>
+<div id="wyprowadz_obwod_mat"></div>
+<br>
+
+<input type="button" value="zamknij okno" onclick="okno_zamknij_mat()"/>
+</body>
+</html>
+
+ </textarea> 
+    </body> 
+</html> 
